@@ -699,19 +699,19 @@ referencing = ">=0.31.0"
 
 [[package]]
 name = "kogwistar"
-version = "0.8.1"
+version = "0.8.4"
 description = "Graph-native substrate for knowledge, conversation, workflow, provenance, replay, and MCP/REST tooling"
 optional = false
 python-versions = ">=3.11"
 groups = ["main"]
 markers = "python_version >= \"3.12\""
 files = [
-    {file = "kogwistar-0.8.1-cp312-abi3-macosx_10_12_x86_64.whl", hash = "sha256:a3ebb9a8226ed5a2aaf2ced3189340cd47d5c35e4ba33fee8e017ceb3ba8c1d3"},
-    {file = "kogwistar-0.8.1-cp312-abi3-macosx_11_0_arm64.whl", hash = "sha256:6da0c198fb6a25ec886694bbe46ad2e0b34f67c50b4486d89cf76f9831ae08e6"},
-    {file = "kogwistar-0.8.1-cp312-abi3-manylinux_2_34_x86_64.whl", hash = "sha256:1a28c2904ce665b56df6c369ea6ab63b062dfb9a9a1a78de9dac9c29562cb689"},
-    {file = "kogwistar-0.8.1-cp312-abi3-win_amd64.whl", hash = "sha256:6a1e76f5eeedb3ffc7b9229c15730fc35da2a21b551cae160d846fbc77579454"},
-    {file = "kogwistar-0.8.1-py3-none-any.whl", hash = "sha256:f928882ad912f55ab7342bae6c703473ed04f16e4c6521d96fc6e7cad9ed33c1"},
-    {file = "kogwistar-0.8.1.tar.gz", hash = "sha256:6aaf03da5cf34f5111ae2b172d7d2de588a6348fa2b3abd9b70793254e4ba5b2"},
+    {file = "kogwistar-0.8.4-cp312-abi3-macosx_10_12_x86_64.whl", hash = "sha256:5c5d341b718cdbbab80f06a8665715e062bde922ea1b571dda22a6faad87eca6"},
+    {file = "kogwistar-0.8.4-cp312-abi3-macosx_11_0_arm64.whl", hash = "sha256:1afd3ef5ab043eb4c12b3b9d28c10e90895033de1e77f283b2015eace48818e0"},
+    {file = "kogwistar-0.8.4-cp312-abi3-manylinux_2_34_x86_64.whl", hash = "sha256:b7d8d962ec6e800eca2734d90dafeeb0b5bd0c439bf3d8d7ee5013ac6e877a68"},
+    {file = "kogwistar-0.8.4-cp312-abi3-win_amd64.whl", hash = "sha256:0a8c0e87e5e562b8e452d9d19979e44387de6994ce695b46202b69016bf6d7c1"},
+    {file = "kogwistar-0.8.4-py3-none-any.whl", hash = "sha256:24b087de8764655111932ee3cd7ec761022a16e72195df745343d8447dbd31e8"},
+    {file = "kogwistar-0.8.4.tar.gz", hash = "sha256:93a4eefc3cd3575b0708969418cfbd783889c9317724f5a12b0fb2d4aa945266"},
 ]
 
 [package.dependencies]
@@ -1723,4 +1723,4 @@ dev = ["pytest"]
 [metadata]
 lock-version = "2.1"
 python-versions = ">=3.11"
-content-hash = "7ecadc8e76964523feba61e8ed4342d1fa3b2702f10b69cf847a54ae873f7bd7"
+content-hash = "08b2b730c281a721af0529f2754d5db7d162f123fe0a34e93537e70e2064bf53"

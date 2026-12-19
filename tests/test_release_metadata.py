@@ -10,18 +10,18 @@ def test_release_metadata_matches_current_sink_version() -> None:
     metadata = tomllib.loads((ROOT / "pyproject.toml").read_text(encoding="utf-8"))
     lock = tomllib.loads((ROOT / "poetry.lock").read_text(encoding="utf-8"))
     workflow = (ROOT / ".github" / "workflows" / "ci.yml").read_text(encoding="utf-8")
-    release_notes = (ROOT / "docs" / "release_0.2.6.md").read_text(encoding="utf-8")
+    release_notes = (ROOT / "docs" / "release_0.2.7.md").read_text(encoding="utf-8")
 
-    assert metadata["project"]["version"] == "0.2.6"
+    assert metadata["project"]["version"] == "0.2.7"
     assert (
-        "kogwistar==0.8.5 ; python_version >= '3.12'"
+        "kogwistar==0.8.6 ; python_version >= '3.12'"
         in metadata["project"]["dependencies"]
     )
     locked_core = next(
         package for package in lock["package"] if package["name"] == "kogwistar"
     )
-    assert locked_core["version"] == "0.8.5"
-    assert "ref: v0.8.5" in workflow
+    assert locked_core["version"] == "0.8.6"
+    assert "ref: v0.8.6" in workflow
     assert "ref: v0.8.1" not in workflow
-    assert "# Kogwistar Obsidian Sink 0.2.6" in release_notes
-    assert "Release tag: `v0.2.6`" in release_notes
+    assert "# Kogwistar Obsidian Sink 0.2.7" in release_notes
+    assert "Release tag: `v0.2.7`" in release_notes
